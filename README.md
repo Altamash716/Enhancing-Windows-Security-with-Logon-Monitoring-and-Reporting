@@ -3,7 +3,8 @@ A hands-on Windows security monitoring project built in a controlled VMware lab 
 The project demonstrates how Windows auditing can be configured to capture security-relevant activity, how administrators can query selected events with PowerShell, 
 And how event-log information can be presented through a browser-accessible HTML report.
 
-Project Overview
+Project Overview:
+
 Organizations need visibility into authentication activity and actions performed on their Windows systems. Without appropriate auditing, administrators may have difficulty investigating successful logons, failed access attempts, process creation, and other security-relevant events.
 
 In this project, I configured Windows Advanced Audit Policy settings, generated test activity using separate local user accounts, inspected Security event logs, and created a basic reporting workflow using PowerShell and IIS.
